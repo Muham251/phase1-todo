@@ -1,0 +1,14 @@
+# Python
+.venv/
+__pycache__/
+
+# Node
+node_modules/
+
+# Claude / Spec tools
+.claude/
+.specify/
+
+# OS / junk
+%USERPROFILE%/
+.DS_Store
